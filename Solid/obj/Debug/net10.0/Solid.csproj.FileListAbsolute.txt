@@ -1,0 +1,15 @@
+C:\Users\Asaaf\RiderProjects\Solid\Solid\bin\Debug\net10.0\Solid.exe
+C:\Users\Asaaf\RiderProjects\Solid\Solid\bin\Debug\net10.0\Solid.deps.json
+C:\Users\Asaaf\RiderProjects\Solid\Solid\bin\Debug\net10.0\Solid.runtimeconfig.json
+C:\Users\Asaaf\RiderProjects\Solid\Solid\bin\Debug\net10.0\Solid.dll
+C:\Users\Asaaf\RiderProjects\Solid\Solid\bin\Debug\net10.0\Solid.pdb
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\Solid.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\Solid.AssemblyInfoInputs.cache
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\Solid.AssemblyInfo.cs
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\Solid.csproj.CoreCompileInputs.cache
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\Solid.dll
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\refint\Solid.dll
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\Solid.pdb
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\Solid.genruntimeconfig.cache
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\ref\Solid.dll
+C:\Users\Asaaf\RiderProjects\Solid\Solid\obj\Debug\net10.0\Solid.sourcelink.json
